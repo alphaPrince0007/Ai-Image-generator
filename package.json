@@ -9,6 +9,9 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@langchain/google-genai": "^2.1.18",
+    "langchain": "^1.2.24",
     "next": "16.1.6",
     "react": "19.2.3",
     "react-dom": "19.2.3"
