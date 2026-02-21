@@ -10,11 +10,15 @@
   },
   "dependencies": {
     "@google/generative-ai": "^0.24.1",
-    "@langchain/google-genai": "^2.1.18",
-    "langchain": "^1.2.24",
+    "@langchain/core": "^1.1.26",
+    "@langchain/google-genai": "^2.1.19",
+    "@types/jszip": "^3.4.0",
+    "jszip": "^3.10.1",
+    "langchain": "^1.2.25",
     "next": "16.1.6",
     "react": "19.2.3",
-    "react-dom": "19.2.3"
+    "react-dom": "19.2.3",
+    "sharp": "^0.34.5"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
